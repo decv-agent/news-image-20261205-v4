@@ -338,7 +338,7 @@ HEROES = [
     dict(n=2, place="PAKISTAN · SIEGE", region="SOUTH ASIA", cert="CONFIRMED",
          scene="reko", tag="8 HOSTAGES DEAD",
          headline="Reko Diq siege ends: 8 hostages killed, gunmen dead",
-         dek="Troops retook Barrick's camp Saturday; captors killed 8 hostages (one Australian, two South Africans). All 7 gunmen dead; 1,000+ out, mine suspended.",
+         dek="Troops retook Barrick's camp Saturday; captors killed 8 hostages. All 7 gunmen dead; 1,000+ out, mine suspended.",
          why="WHY IT MATTERS: a flagship copper-gold project is shut.",
          src="5 Dec · AP / Reuters"),
     dict(n=3, place="UNITED STATES · JUSTICE", region="N. AMERICA", cert="CONFIRMED",
@@ -353,66 +353,58 @@ MEDIUMS = [
     dict(n=4, place="THE GAMBIA · ELECTION", region="AFRICA", cert="CONFIRMED",
          scene="gambia", tag="COUNTING",
          headline="Polls close; Gambia counts marble votes",
-         dek="Barrow seeks third term vs six rivals; counting from 17:00 GMT. Result Sunday.",
+         dek="Barrow seeks a third term against six challengers; counting began 17:00 GMT. Result due Sunday.",
          src="Reuters / AP"),
     dict(n=5, place="GAZA · HUMANITARIAN", region="MIDDLE EAST", cert="REPORTED",
          scene="gaza", tag="12 CAMPS",
          headline="Storms flood 12 Gaza camps",
-         dek="Rain swamped 12 camps, hitting 4,000+; WHO warns 570 meningitis cases (Fri).",
+         dek="Rain swamped 12 camps, hitting 4,000+ people; WHO warns of 570 meningitis cases (warned Fri).",
          src="Al Jazeera / WHO"),
     dict(n=6, place="SUDAN · WAR · FRI STRIKE", region="AFRICA", cert="REPORTED",
          scene="sudan", tag="25 KILLED",
          headline="Drone strike kills 25 of one family",
-         dek="Fri dawn strike on a truck: 25 dead, 27 hurt. Monitors blame army drone.",
+         dek="Fri dawn strike on a truck in W. Kordofan killed 25, wounded 27; toll condemned Sat. Monitors blame army drone.",
          when="Toll Sat", src="Sudan War Monitor"),
     dict(n=7, place="SAUDI ARABIA · WAR", region="MIDDLE EAST", cert="REPORTED",
          scene="saudi", tag="MISSILE DOWNED",
          headline="Saudis say Houthi missile downed over Riyadh",
-         dek="Missile aimed at Riyadh destroyed; second hit Farasan pier, no injuries.",
+         dek="Coalition destroyed a ballistic missile aimed at Riyadh; a second hit Farasan pier, no injuries.",
          src="Reuters / SPA"),
     dict(n=8, place="IRAN · GULF", region="MIDDLE EAST", cert="CLAIM",
          scene="tankers", tag="5 TANKERS?",
          headline="IRGC says 5 tankers exploded in the Gulf",
-         dek="Iran says crude-transfer ships caught fire; AP could not verify the claim.",
+         dek="Iran says illicit crude-transfer ships caught fire; AP could not verify. UKMTO logged a tanker hit 04:56.",
          src="IRGC / AP"),
-    dict(n=9, place="QATAR · DIPLOMACY", region="MIDDLE EAST", cert="CONFIRMED",
-         scene="doha", tag="24TH FORUM",
-         headline="Doha Forum opens on 'global trust'",
-         dek="6,750 delegates from 126 countries; Guterres honoured at opening.",
-         src="QNA / Reuters"),
-    dict(n=10, place="VENEZUELA · POLITICS", region="LATIN AM.", cert="CONFIRMED",
+    dict(n=9, place="VENEZUELA · POLITICS", region="LATIN AM.", cert="CONFIRMED",
          scene="venezuela", tag="LEADER UNHURT",
          headline="Stones thrown at Machado's convoy",
-         dek="Stones hit her convoy en route to Guanare; no injuries. Gonzalez joined her.",
+         dek="Stones hit the opposition leader's convoy en route to Guanare; no injuries. Gonzalez joined her.",
          src="Reuters / AFP"),
-    dict(n=11, place="NIGERIA · THU-FRI RAIDS", region="AFRICA", cert="REPORTED",
-         scene="plateau", tag="62 DEAD",
-         headline="Plateau raids: toll rises to 62",
-         dek="Barkin Ladi raids Thu-Fri; Sat toll 62 incl. 4 security, 1,000+ houses burnt.",
-         when="Sat toll", src="Reuters / AFP"),
-    dict(n=12, place="CHINA · SPACE", region="ASIA", cert="OFFICIAL",
+    dict(n=10, place="CHINA · SPACE", region="ASIA", cert="OFFICIAL",
          scene="tianwen", tag="FIRST SAMPLES",
          headline="Tianwen-2 grabs asteroid samples",
-         dek="Touched asteroid Kamo'oalewa 03:59 GMT; China's first sample return.",
+         dek="Probe touched asteroid Kamo'oalewa at 03:59 GMT, China's first asteroid sample return.",
          src="CNSA"),
-    dict(n=13, place="UGANDA · ROADS", region="AFRICA", cert="CONFIRMED",
+    dict(n=11, place="UGANDA · ROADS", region="AFRICA", cert="CONFIRMED",
          scene="uganda", tag="10 KILLED",
          headline="Bus-taxi crash kills 10 in Kassanda",
-         dek="Bus and taxi collided Saturday; 10 dead, six critically injured.",
+         dek="Bus and taxi collided in Kassanda district Saturday; 10 dead, six critically injured.",
          src="Police / local media"),
-    dict(n=14, place="ENGLAND · FOOTBALL", region="EUROPE", cert="CONFIRMED",
+    dict(n=12, place="ENGLAND · FOOTBALL", region="EUROPE", cert="CONFIRMED",
          scene="football", tag="CHE 3-0 LIV",
          headline="Chelsea beat 10-man Liverpool 3-0",
-         dek="Caicedo, Emegha, Estevao score after Barcola's red card on the hour.",
+         dek="Caicedo, Emegha and Estevao score after Barcola's red card on the hour.",
          src="Reuters / Sky"),
-    dict(n=15, place="UAE · FORMULA 1", region="MIDDLE EAST", cert="CONFIRMED",
+    dict(n=13, place="UAE · FORMULA 1", region="MIDDLE EAST", cert="CONFIRMED",
          scene="f1", tag="MAIDEN POLE",
          headline="Hadjar takes first F1 pole in Abu Dhabi",
-         dek="1:23.956 beats Antonelli and Russell for Sunday's finale grid.",
+         dek="Hadjar laps 1:23.956 to beat Antonelli and Russell for Sunday's finale grid.",
          src="F1 / Reuters"),
 ]
 
 BRIEFS = [
+    (14, "QATAR · DIPLOMACY", "Doha Forum opens on 'global trust'; 6,750 delegates", "QNA"),
+    (15, "NIGERIA · PLATEAU", "Thu-Fri raids: Sat toll 62, 1,000+ houses burnt", "Reuters"),
     (16, "PREMIER LEAGUE", "Brentford 1-1 Man City, Thiago 88'; Villa 3-3 Palace", "PL"),
     (17, "PREMIER LEAGUE", "Man Utd 3-1 Coventry after protest delay; Leeds 2-1", "PL"),
     (18, "EUROPE FOOTBALL", "Barca 4-1 Celta; Frosinone 4-4 Inter; Lecce stun Napoli", "Reuters"),
@@ -446,7 +438,7 @@ STATS = [
     ("1961", "last US military\nexecution before Sat", 3),
     ("1.15m", "Gambians registered\nto vote by marble", 4),
     ("570", "suspected meningitis\ncases in Gaza: WHO", 5),
-    ("62", "Plateau raid toll\ngiven Saturday", 11),
+    ("62", "Plateau raid toll\ngiven Saturday", 15),
 ]
 
 TIMELINE = [
@@ -459,8 +451,8 @@ TIMELINE = [
 
 PINS = [(1, 30.5, 50.4), (2, 61.7, 29.2), (3, -97.7, 31.1), (4, -15.5, 13.4),
         (5, 34.4, 31.4), (6, 28.5, 12.5), (7, 46.7, 24.6), (8, 56.5, 26.5),
-        (9, 51.5, 25.3), (10, -69.7, 9.0), (11, 8.9, 9.5), (12, 116.4, 39.9),
-        (13, 32.0, 0.8), (14, -0.2, 51.5), (15, 54.6, 24.5)]
+        (9, -69.7, 9.0), (10, 116.4, 39.9), (11, 32.0, 0.8),
+        (12, -0.2, 51.5), (13, 54.6, 24.5)]
 
 DATE_CHECK = ("DATE CHECK - a record, not a forecast: compiled Sun 6 Dec from Saturday reports. "
               "LEFT OUT, NOT 5 DEC: Mauritania migrant boat 1-2 Dec (100+ feared dead) - Myanmar anti-ICJ "
@@ -480,7 +472,7 @@ T(12, 70, "12 killed in Ukraine - Fort Hood gunman executed - Reko Diq siege end
 R(764, 10, 248, 74, outline=GOLD, width=1.4)
 T(888, 16, "39 STORIES", F(SANS_B, 19), GOLD, "ma")
 T(888, 40, "6 CONTINENTS + SPACE", F(SANS_B, 10), (250, 246, 235), "ma")
-T(888, 54, "15 DRAWN · ALL DATED 5 DEC", F(SANS_B, 10), (250, 246, 235), "ma")
+T(888, 54, "13 DRAWN · ALL DATED 5 DEC", F(SANS_B, 10), (250, 246, 235), "ma")
 
 # stat rail
 T(10, 100, "SATURDAY\nIN NUMBERS", F(SANS_B, 9.5), NAVY)
@@ -521,23 +513,23 @@ def tag(x, y, w, s):
 
 def card(x, y, w, h, st, hero=False):
     R(x, y, w, h, fill=PAPER, outline=LINE, width=1)
-    sh = 72 if hero else 44
+    sh = 80 if hero else 52
     SCENES[st["scene"]](x + 3, y + 3, w - 6, sh)
     badge(x + 5, y + 5, st["n"], hero)
     tag(x + 3, y + 3, w - 6, st["tag"])
     cy = y + sh + 7
-    T(x + 7, cy, st["place"], F(SANS_B, 8 if hero else 7.2), REGION[st["region"]])
-    cy += 12 if hero else 10
-    hf = F(SERIF_B, 18.5 if hero else 11.6)
+    T(x + 7, cy, st["place"], F(SANS_B, 8 if hero else 7.8), REGION[st["region"]])
+    cy += 12 if hero else 11
+    hf = F(SERIF_B, 19.5 if hero else 13.4)
     hl = wrap(st["headline"], hf, w - 14)
     for ln in hl[:3]:
         T(x + 7, cy, ln, hf, INK)
-        cy += 20 if hero else 13.4
-    df = F(SANS, 9.3 if hero else 7.9)
+        cy += 20.5 if hero else 15
+    df = F(SANS, 9.5 if hero else 8.6)
     cy += 1
-    for ln in wrap(st["dek"], df, w - 14)[:3 if hero else 2]:
+    for ln in wrap(st["dek"], df, w - 14)[:3]:
         T(x + 7, cy, ln, df, (58, 56, 52))
-        cy += 11 if hero else 9.4
+        cy += 11 if hero else 10.2
     if hero:
         wy = y + h - 36
         R(x + 7, wy, 2.6, 20, fill=RED)
@@ -553,17 +545,17 @@ def card(x, y, w, h, st, hero=False):
 # heroes
 for i, st in enumerate(HEROES):
     card(10 + i * 337, 200, 330, 204, st, hero=True)
-# mediums 6 + 6
+# mediums 5 + 5 (winner geometry: bigger headlines, taller scenes)
 for r_ in range(2):
-    for c_ in range(6):
-        st = MEDIUMS[r_ * 6 + c_]
-        card(10 + c_ * 169, 408 + r_ * 138, 164, 134, st)
+    for c_ in range(5):
+        st = MEDIUMS[r_ * 5 + c_]
+        card(10 + c_ * 202, 408 + r_ * 150, 196, 146, st)
 
 # map + briefs
-my = 683
-R(10, my, 318, 190, fill=(238, 242, 238), outline=LINE, width=1)
+my = 708
+R(10, my, 318, 182, fill=(238, 242, 238), outline=LINE, width=1)
 T(18, my + 6, "WHERE IT HAPPENED", F(SANS_B, 10), NAVY)
-T(320, my + 7, "pins 1-15", F(SANS, 8), MUT, "ra")
+T(320, my + 7, "pins 1-13", F(SANS, 8), MUT, "ra")
 # coarse continents (lon/lat polygons)
 CONT = [
     [(-168, 66), (-140, 70), (-125, 72), (-110, 68), (-95, 70), (-85, 66), (-80, 62), (-78, 58), (-65, 50), (-60, 46), (-70, 42), (-74, 38), (-76, 34), (-81, 31), (-81, 25), (-84, 30), (-90, 29), (-97, 26), (-97, 20), (-94, 17), (-87, 13), (-83, 9), (-79, 9), (-83, 15), (-90, 14), (-97, 16), (-105, 20), (-110, 24), (-114, 30), (-120, 35), (-124, 42), (-124, 48), (-132, 56), (-150, 60), (-165, 60)],
@@ -572,13 +564,13 @@ CONT = [
     [(-9, 43), (-2, 44), (0, 46), (-5, 48), (0, 49), (2, 51), (5, 53), (8, 55), (8, 57), (12, 56), (18, 56), (21, 55), (24, 58), (28, 59), (30, 60), (28, 66), (32, 70), (45, 68), (55, 69), (68, 69), (75, 72), (90, 75), (105, 77), (120, 73), (135, 72), (150, 70), (165, 69), (178, 66), (178, 64), (162, 60), (156, 51), (142, 50), (141, 45), (135, 35), (129, 33), (122, 31), (120, 26), (110, 20), (108, 15), (104, 9), (100, 6), (98, 10), (94, 17), (92, 21), (89, 22), (86, 20), (80, 15), (77, 8), (72, 20), (66, 25), (61, 25), (57, 27), (52, 26), (50, 29), (48, 30), (44, 29), (43, 12), (40, 15), (35, 28), (36, 36), (30, 36), (27, 37), (23, 36), (19, 40), (15, 38), (12, 44), (7, 44), (3, 43), (-2, 37), (-6, 36), (-9, 37)],
     [(113, -22), (114, -28), (115, -34), (118, -35), (124, -33), (130, -32), (135, -35), (138, -36), (140, -38), (145, -38), (150, -37), (153, -30), (153, -27), (151, -24), (149, -20), (146, -19), (142, -11), (142, -14), (141, -17), (136, -15), (135, -12), (132, -11), (126, -14), (122, -17), (118, -20), (114, -22)],
 ]
-mx, myy, mw, mh = 16, my + 26, 306, 142
+mx, myy, mw, mh = 16, my + 24, 306, 130
 def mp(lon, lat):
     return (mx + (lon + 180) / 360 * mw, myy + (78 - lat) / 140 * mh)
 for cont in CONT:
     poly([mp(a, b) for a, b in cont], (178, 200, 172))
-T(18, my + 172, "Pins match stories 1-15 · 6 continents + space", F(SANS, 7.6), MUT)
-NUDGE = {5: (-7, -4), 7: (-6, 5), 8: (8, -5), 9: (2, 7), 15: (9, 4), 2: (6, 2)}
+T(18, my + 162, "Pins match stories 1-13 · 6 continents + space", F(SANS, 7.6), MUT)
+NUDGE = {5: (-7, -4), 7: (-6, 5), 8: (8, -5), 13: (9, 4), 2: (6, 2)}
 for n, lon, lat in PINS:
     px, py = mp(lon, lat)
     dx, dy = NUDGE.get(n, (0, 0))
@@ -586,14 +578,14 @@ for n, lon, lat in PINS:
     circ(px, py, 6.8, RED if n <= 3 else NAVY)
     T(px, py - 4.2, str(n), F(SANS_B, 7.2), (252, 252, 252), "ma")
 
-R(334, my, 680, 190, fill=NAVY, outline=LINE, width=1)
+R(334, my, 680, 182, fill=NAVY, outline=LINE, width=1)
 T(344, my + 6, "ALSO ON SATURDAY 5 DECEMBER", F(SANS_B, 11), GOLD)
-T(1004, my + 7, "24 MORE · ALL SOURCED", F(SANS_B, 8.5), (200, 212, 228), "ra")
+T(1004, my + 7, "26 MORE · ALL SOURCED", F(SANS_B, 8.5), (200, 212, 228), "ra")
 for i, (n, place, text, src) in enumerate(BRIEFS):
-    col = 0 if i < 12 else 1
-    row = i % 12
+    col = 0 if i < 13 else 1
+    row = i % 13
     bx = 344 + col * 340
-    by = my + 28 + row * 13.2
+    by = my + 25 + row * 11.9
     T(bx, by, str(n), F(SANS_B, 8.6), GOLD)
     pf = F(SANS_B, 7.8)
     T(bx + 20, by, place, pf, (250, 246, 235))
@@ -606,15 +598,15 @@ for i, (n, place, text, src) in enumerate(BRIEFS):
     T(bx + 324, by, src, F(SANS, 7.2), (150, 166, 188), "ra")
 
 # date check + footer
-R(10, 877, 1004, 56, fill=PAPER, outline=RED, width=1.6)
-para(18, 883, DATE_CHECK, F(SANS, 8.6), 988, 10.6, (70, 30, 30), 5)
-T(10, 939, "CONFIRMED 2+ outlets · OFFICIAL gov't / agency · REPORTED single source · CLAIM unverified · "
+R(10, 894, 1004, 50, fill=PAPER, outline=RED, width=1.6)
+para(18, 899, DATE_CHECK, F(SANS, 8.4), 988, 10.2, (70, 30, 30), 5)
+T(10, 948, "CONFIRMED 2+ outlets · OFFICIAL gov't / agency · REPORTED single source · CLAIM unverified · "
            "Every card dated 5 Dec unless its line says otherwise · Drawings are illustrations",
   F(SANS_B, 8.2), NAVY)
-T(10, 956, "THE WORLD IN ONE DAY — Saturday 5 December 2026 — 39 stories — final edition",
+T(10, 964, "THE WORLD IN ONE DAY — Saturday 5 December 2026 — 39 stories — final edition",
   F(SANS_B, 9), MUT)
-T(1014, 956, "Drawings are illustrations, not photos", F(SANS, 8.4), MUT, "ra")
-T(512, 978, "Saturday 5 December 2026", F(SERIF_B, 13), NAVY, "ma")
+T(1014, 964, "Drawings are illustrations, not photos", F(SANS, 8.4), MUT, "ra")
+T(512, 984, "Saturday 5 December 2026", F(SERIF_B, 13), NAVY, "ma")
 
 # downscale + byte diet
 out = img.resize((1024, 1024), Image.LANCZOS)
